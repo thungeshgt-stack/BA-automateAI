@@ -1,0 +1,33 @@
+# Environment & secrets — never commit these
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Database (SQLite lives locally, not in git)
+*.db
+*.sqlite
+*.sqlite3
+instance/
+backend/data/
+
+# Uploaded documents
+uploads/*
+!uploads/.gitkeep
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
