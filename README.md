@@ -307,3 +307,6 @@ git push -u origin main
 | Upload rejected | Only `.pdf`, `.txt`, `.md`, non-empty, ≤ 10 MB. Scanned image-only PDFs have no extractable text. |
 | Port 5000 in use | Set `PORT=5001` in `.env` and restart. |
 | Start fresh | Stop the server, delete `backend/data/gt_automate.db` and files in `uploads/` (keep `.gitkeep`), restart. |
+
+    ** Public URL - https://ba-automateai.onrender.com**
+    
